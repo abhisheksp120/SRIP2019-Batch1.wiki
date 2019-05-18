@@ -5,7 +5,7 @@
 
 **Week of internship:** 1
 
-**Activities :** Learned about HTML,CSS &,Javascript. And learned about different Javascript librabires and framwork .Learned different function of jQuery to implement the experiment.
+**Activities :** Learned about HTML,CSS &,Javascript. And learned about different Javascript libraries and framwork .Learned different function of jQuery to implement the experiment.
 
 **Issues/Challenges:** Learning jQuery,and choosing of framwork to implement the experiment.
 
